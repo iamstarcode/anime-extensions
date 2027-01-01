@@ -88,10 +88,10 @@ python3 scripts/build.py --zip myext     # also create dist/myext-<version>.zip
 
 ## Installing
 
-From anime-gui: open **Settings → Sources & Search** and add the repository URL:
+From anime-gui: open **Settings → Sources & Search**, add the repository, and choose extensions to install:
 
 ```text
 iamstarcode/anime-extensions
 ```
 
-This repository is currently private, so the in-app unauthenticated installer cannot fetch it. For local development, install a package folder directly (for example `animepahe/`) or copy package folders into `~/.config/anime-gui/extensions/`. Downloading the repository as a zip or folder gives the whole collection; install one package subfolder at a time with **Install folder**.
+This repository is public, so the in-app repository installer can fetch `repo.json`, `index.json`, and package files directly. You can also install a local package folder directly (for example `animepahe/`) or copy package folders into `~/.config/anime-gui/extensions/`. Downloading the repository as a zip or folder gives the whole collection; install one package subfolder at a time with **Install folder**.
