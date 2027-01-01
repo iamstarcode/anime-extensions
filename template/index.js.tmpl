@@ -1,0 +1,48 @@
+// @ts-check
+/// <reference path="../extension-api.d.ts" />
+
+const API = 'https://api.example.com';
+
+const source = {
+  async search(query, ctx) {
+    const response = await ctx.http.get(`${API}/search`, {
+      query: { q: query },
+      responseType: 'json',
+    });
+    const items = Array.isArray(response.body?.items) ? response.body.items : [];
+    return items.map((item) => ({
+      id: String(item.id),
+      title: String(item.title || 'Unknown'),
+    }));
+  },
+
+  async feed(feedId, { page }, ctx) {
+    const response = await ctx.http.get(`${API}/feed/${encodeURIComponent(feedId)}`, {
+      query: { page },
+      responseType: 'json',
+    });
+    const items = Array.isArray(response.body?.items) ? response.body.items : [];
+    return {
+      items: items.map((item) => ({
+        id: String(item.id),
+        title: String(item.title || 'Unknown'),
+      })),
+      hasMore: Boolean(response.body?.hasMore),
+    };
+  },
+
+  async episodes(anime, range, ctx) {
+    return [];
+  },
+
+  async links(anime, episode, ctx) {
+    return [];
+  },
+
+  async resolveDirect(link, ctx) {
+    if (!link.url) throw new SourceError('No direct URL on link');
+    return { url: link.url };
+  },
+};
+
+registerExtension({ sources: { '__ID__': source } });
