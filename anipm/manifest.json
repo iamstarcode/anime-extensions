@@ -1,0 +1,54 @@
+{
+  "id": "anipm",
+  "name": "AniPM",
+  "version": "0.2.0",
+  "apiVersion": 1,
+  "hosts": [
+    "anipm.pk",
+    "embed.settlar.io"
+  ],
+  "browserHosts": [],
+  "hostConcurrency": {
+    "anipm.pk": 4,
+    "embed.settlar.io": 1
+  },
+  "sources": [
+    {
+      "id": "anipm",
+      "name": "AniPM",
+      "capabilities": [
+        "stream"
+      ],
+      "maxConcurrentEpisodes": 4,
+      "priority": 0,
+      "feeds": [
+        {
+          "id": "trending",
+          "name": "Trending",
+          "description": "Titles trending on AniPM."
+        },
+        {
+          "id": "top-weekly-anime",
+          "name": "Top Weekly Anime",
+          "description": "Most watched anime this week."
+        },
+        {
+          "id": "top-weekly-movies",
+          "name": "Top Weekly Movies",
+          "description": "Most watched movies this week."
+        },
+        {
+          "id": "popular",
+          "name": "Popular",
+          "description": "Popular titles in the AniPM catalog."
+        },
+        {
+          "id": "latest",
+          "name": "Newest",
+          "description": "Recently added titles."
+        }
+      ]
+    }
+  ],
+  "settings": []
+}

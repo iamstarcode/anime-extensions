@@ -1,0 +1,28 @@
+{
+  "extensions": [
+    {
+      "apiVersion": 1,
+      "files": {
+        "icon.png": "97d23ed2a07bf68add10eb7f34f18895ff1d743b643794fd580994e3768c4084",
+        "index.js": "514d2b1855d56fabd678b0f642e7ce279b9e8cf9ae7f40fbb9ecc5b36be8b004",
+        "manifest.json": "7cb37923b0420fd3702e343211a8422f6babd5ab52709e5131925b7d1c0969f2"
+      },
+      "id": "animepahe",
+      "name": "AnimePahe",
+      "path": "animepahe",
+      "version": "1.1.0"
+    },
+    {
+      "apiVersion": 1,
+      "files": {
+        "index.js": "60e89352d867b496044b0893d6d62c0c0ac5f082ef73a54997bdd2aa4a9d514f",
+        "manifest.json": "5dcc642bf874cd62e8d1cbd0101f05b2756e471232cbaf3fc9debb4c854ead08"
+      },
+      "id": "anipm",
+      "name": "AniPM",
+      "path": "anipm",
+      "version": "0.2.0"
+    }
+  ],
+  "formatVersion": 1
+}
